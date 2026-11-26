@@ -1,0 +1,21 @@
+/* AJAX CUSTOM PRELOADER */
+#loader_wrapper{
+    display: none;
+    background: #000;
+    height: 100%;
+    opacity: 0.7;
+    position: fixed;
+    width: 100%;
+    z-index: 2000;
+    top: 0;
+    left: 0;
+}
+svg.loader {
+    height: 130px;
+    margin: auto;
+    position: absolute;
+    top: 0; left: 0; bottom: 0; right: 0;
+}
+
+svg.basket_top
+/* AJAX CUSTOM PRELOADER END */

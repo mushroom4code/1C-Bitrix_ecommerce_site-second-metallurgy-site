@@ -1,0 +1,24 @@
+@media (max-width: 576px) {
+	
+	 .header .request-call {
+                background: transparent;
+    margin-right: 0;
+    /*padding-top: 16px;*/
+}
+
+.header .request-call span {
+	display: none;
+}
+
+  .header .request-call i {
+    display: block;
+  }
+
+	.header .request-call:hover {
+		background-color: transparent;
+	}
+	
+	.header .request-call:hover i {
+		color: #FF6600;
+	}
+}
